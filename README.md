@@ -1,7 +1,6 @@
 <h1 align="center">Hi , I'm Agustín Salinas</h1>
 <h3 align="center">Software developer and Systems Engineering student from Argentina</h3>
 
-- 💡 Expanding my skillset with **Flask, PostgreSQL, Docker and JavaScript**
 
 
 
